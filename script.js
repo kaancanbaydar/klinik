@@ -1,4 +1,4 @@
-/* === 1. DİL VERİTABANI === */
+/* === 1. TRANSLATIONS === */
 const langData = {
     tr: {
         menu_process: "Süreç", menu_results: "Sonuçlar", menu_faq: "S.S.S", menu_info: "Bilgi", menu_contact: "Ücretsiz Analiz",
@@ -16,7 +16,7 @@ const langData = {
         faq_q5: "Özel şampuan süresi?", faq_a5: "En az 1 ay kullanmanız önerilir.",
         faq_q6: "Panthenol sprey kullanımı?", faq_a6: "Kabuklar dökülene kadar (yaklaşık 15 gün) nemlendirme için kullanılmalıdır.",
         
-        // BİLGİ BÖLÜMÜ
+        // INFO SECTION
         info_main_title: "Saç Ekimi Rehberi",
         info_h1: "Saç Ekimi Nedir?",
         info_p1: "Saç ekimi, saç dökülmesi yaşanan bölgelere sağlıklı saç köklerinin nakledilmesiyle yapılan kalıcı bir tedavi yöntemidir. Genellikle ense bölgesinden alınan greftlerle yapılır.",
@@ -139,7 +139,7 @@ const langData = {
     }
 };
 
-/* === 2. DİL DEĞİŞTİRME === */
+/* === 2. LANGUAGE SWITCHER === */
 function changeLanguage(lang) {
     const elements = document.querySelectorAll('[data-lang]');
     const currentBtn = document.getElementById('currentLangBtn');
@@ -174,7 +174,7 @@ setInterval(rotateHero, 5000);
 /* === 4. GALLERY SCROLL === */
 function scrollGallery(direction) {
     const container = document.getElementById('galleryScroller');
-    const scrollAmount = 340; // Kart genişliği + boşluk
+    const scrollAmount = 340; // Card width + gap
     container.scrollBy({
         left: direction * scrollAmount,
         behavior: 'smooth'

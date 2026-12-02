@@ -1,0 +1,8 @@
+# Never commit installers or binaries
+*.exe
+*.msi
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
